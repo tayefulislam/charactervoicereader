@@ -1,0 +1,15 @@
+{
+  "name": "Character Voice Reader",
+  "short_name": "Voice Reader",
+  "description": "Read words and characters aloud with your browser's built-in voice engine.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f7f6",
+  "theme_color": "#16745c",
+  "orientation": "any",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/icon-maskable.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
